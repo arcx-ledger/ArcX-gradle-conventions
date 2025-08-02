@@ -1,0 +1,1 @@
+Convention plugin that applies the minimal of set 'com.arcx.gradle' convention plugins necessary to build a Gradle plugin
