@@ -9,7 +9,6 @@ plugins {
 }
 
 group = "com.arcx.gradle"
-version = "1.0-SNAPSHOT"
 description = "Gradle convention plugins used by ArcX projects"
 
 dependencies {
